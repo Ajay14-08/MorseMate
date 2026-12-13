@@ -1,26 +1,26 @@
 # MorseMate | Endurance Quantum Telemetry
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/JAVA-25-orange?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/JAVA-25-orange?style=for-the-badge\&logo=openjdk\&logoColor=white)" alt="Java 25"/>
-&#x20; \<img src="[https://img.shields.io/badge/JAKARTA_SERVLETS-6.1-blue?style=for-the-badge](https://img.shields.io/badge/JAKARTA_SERVLETS-6.1-blue?style=for-the-badge)" alt="Jakarta Servlets 6.1"/>
-&#x20; \<img src="[https://img.shields.io/badge/JSP\_%26_JSTL-3.0-purple?style=for-the-badge](https://img.shields.io/badge/JSP_%26_JSTL-3.0-purple?style=for-the-badge)" alt="JSP and JSTL"/>
-&#x20; \<img src="[https://img.shields.io/badge/APACHE_TOMCAT-11-yellow?style=for-the-badge&logo=apachetomcat&logoColor=black](https://img.shields.io/badge/APACHE_TOMCAT-11-yellow?style=for-the-badge\&logo=apachetomcat\&logoColor=black)" alt="Apache Tomcat 11"/>
-&#x20; \<img src="[https://img.shields.io/badge/MAVEN-WAR-red?style=for-the-badge&logo=apachemaven&logoColor=white](https://img.shields.io/badge/MAVEN-WAR-red?style=for-the-badge\&logo=apachemaven\&logoColor=white)" alt="Maven WAR"/>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/JAVA-25-orange?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 25"/>
+  <img src="https://img.shields.io/badge/JAKARTA_SERVLETS-6.1-blue?style=for-the-badge" alt="Jakarta Servlets 6.1"/>
+  <img src="https://img.shields.io/badge/JSP_%26_JSTL-3.0-purple?style=for-the-badge" alt="JSP and JSTL"/>
+  <img src="https://img.shields.io/badge/APACHE_TOMCAT-11-yellow?style=for-the-badge&logo=apachetomcat&logoColor=black" alt="Apache Tomcat 11"/>
+  <img src="https://img.shields.io/badge/MAVEN-WAR-red?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven WAR"/>
+</p>
 
-\<p align="center">
-&#x20; \<strong>A Java Servlet-based Morse Code Encoder and Decoder inspired by the science-fiction film Interstellar.\</strong>
-\</p>
+<p align="center">
+  <strong>A Java Servlet-based Morse Code Encoder and Decoder inspired by the science-fiction film Interstellar.</strong>
+</p>
 
-\<p align="center">
-&#x20; \<em>STAY // ENDURANCE // TESSERACT RELAY\</em>
-\</p>
+<p align="center">
+  <em>STAY // ENDURANCE // TESSERACT RELAY</em>
+</p>
 
 ---
 
 ## 🌌 About the Project
 
-**MorseMate** is a web-based Morse Code Encoder and Decoder built using Java Servlets, JSP, HTML, CSS and JavaScript.
+**MorseMate** is a web-based Morse Code Encoder and Decoder built using Java Servlets, JSP, HTML, CSS, and JavaScript.
 
 The application allows users to convert plain text into International Morse Code and decode incoming Morse signals back into readable text.
 
@@ -46,17 +46,17 @@ I wanted to explore how a familiar concept like Morse Code could be transformed 
 
 The main application interface, encoding and decoding panels, and the International Morse Code reference matrix.
 
-\<p align="center">
-&#x20; \<img src="screenshots/Home_Sections.png" alt="MorseMate core system and telemetry modules" width="100%"/>
-\</p>
+<p align="center">
+  <img src="screenshots/Home_Sections.png" alt="MorseMate core system and telemetry modules" width="100%"/>
+</p>
 
 ### 02. Project Briefing, Crew Dossier & System Alerts
 
 The project explanation, developer profile, and application notification system.
 
-\<p align="center">
-&#x20; \<img src="screenshots/About_Sections_Updated.jpg" alt="MorseMate about sections and system alerts" width="100%"/>
-\</p>
+<p align="center">
+  <img src="screenshots/About_Sections_Updated.jpg" alt="MorseMate about sections and system alerts" width="100%"/>
+</p>
 
 ---
 
@@ -72,7 +72,7 @@ The project explanation, developer profile, and application notification system.
 ### 2. Morse-to-Text Decoding
 
 - Converts valid Morse Code sequences into readable text.
-- Supports letters, numbers and word delimiters.
+- Supports letters, numbers, and word delimiters.
 - Handles invalid input through validation and notification messages.
 
 ### 3. Interactive Morse Reference Matrix
@@ -85,7 +85,7 @@ The project explanation, developer profile, and application notification system.
 
 - Plays encoded Morse output as audio signals.
 - Allows incoming Morse sequences to be played.
-- Uses different signal and silence intervals to represent dots, dashes and character separation.
+- Uses distinct signal and silence intervals to represent dots, dashes, and character separation.
 - Prevents overlapping playback requests.
 
 ### 5. Copy to Clipboard
@@ -119,7 +119,7 @@ The project explanation, developer profile, and application notification system.
 
 - Explains the inspiration and development journey.
 - Describes the application's capabilities and architecture.
-- Includes developer information, technical interests and profile links.
+- Includes developer information, technical interests, and profile links.
 
 ---
 
@@ -189,11 +189,11 @@ The conversion logic is separated from the presentation layer using a dedicated 
 
 **1. Presentation Layer — JSP**
 
-The JSP page provides the user interface for entering text, submitting Morse signals and displaying conversion results.
+The JSP page provides the user interface for entering text, submitting Morse signals, and displaying conversion results.
 
 **2. Controller Layer — Java Servlets**
 
-The servlets receive HTTP requests, retrieve submitted parameters and coordinate the required operations.
+The servlets receive HTTP requests, retrieve submitted parameters, and coordinate the required operations.
 
 The main application endpoints are:
 
@@ -262,13 +262,19 @@ MorseMate/
 ├── src/
 │   └── main/
 │       ├── java/
-│       │   └── ... Java Servlets and MorseService
+│       │   └── com/
+│       │       └── morsemate/
+│       │           ├── HomeServlet.java
+│       │           ├── EncodeServlet.java
+│       │           ├── DecodeServlet.java
+│       │           ├── DownloadServlet.java
+│       │           └── MorseService.java
 │       │
 │       └── webapp/
 │           ├── WEB-INF/
 │           │   └── views/
 │           │       └── index.jsp
-│           │
+│           ├── morse-code.svg
 │           └── style.css
 │
 ├── screenshots/
@@ -286,8 +292,6 @@ MorseMate/
 ├── Dockerfile
 └── README.md
 ```
-
-*The Java package directories are abbreviated here to keep the structure readable.*
 
 ---
 
@@ -317,7 +321,7 @@ mvn -version
 Open your terminal or PowerShell and execute:
 
 ```bash
-git clone https://github.com/Ajay14-08/MorseMate.git
+git clone [https://github.com/Ajay14-08/MorseMate.git](https://github.com/Ajay14-08/MorseMate.git)
 ```
 
 Navigate into the project directory:
@@ -396,7 +400,7 @@ If you prefer working directly in IntelliJ IDEA:
 5. Deploy the generated WAR file to Apache Tomcat 11.
 6. Start Tomcat and open the application in your browser.
 
-This approach lets you edit the JSP, CSS and Java files, rebuild the WAR and test the updated application locally.
+This approach lets you edit the JSP, CSS, and Java files, rebuild the WAR, and test the updated application locally.
 
 ---
 
@@ -408,7 +412,7 @@ This approach lets you edit the JSP, CSS and Java files, rebuild the WAR and tes
 2. Enter a message containing letters and numbers.
 3. Select **Transmit Signal**.
 4. View the generated Morse Code.
-5. Use Copy, Download or Play Morse to interact with the result.
+5. Use **Copy**, **Download**, or **Play Morse** to interact with the result.
 
 ### Decode a Morse Signal
 
@@ -427,11 +431,11 @@ This approach lets you edit the JSP, CSS and Java files, rebuild the WAR and tes
 
 ### Play Morse Audio
 
-Use the Play Morse button to hear the encoded output or incoming Morse sequence.
+Use the **Play Morse** button to hear the encoded output or incoming Morse sequence.
 
 ### Download Results
 
-Use the Download button to save the generated result as a text file.
+Use the **Download** button to save the generated result as a text file.
 
 ---
 
@@ -465,7 +469,7 @@ Some of the key concepts I explored were:
 - Using JSTL for server-side rendering and conditional output.
 - Packaging a Java web application using Maven.
 - Deploying a WAR application on Apache Tomcat.
-- Working with HTML, CSS and JavaScript for browser interactions.
+- Working with HTML, CSS, and JavaScript for browser interactions.
 - Using Docker and Render as part of the deployment workflow.
 - Managing source code and project updates using Git and GitHub.
 
@@ -491,11 +495,18 @@ Some possible directions for future development include:
 
 B.E. Computer Science and Engineering student at the College of Engineering, Guindy, Anna University.
 
-Interested in software development, problem-solving, Java, C++, data structures and building practical applications.
+Interested in software development, problem-solving, Java, C++, data structures, and building practical applications.
 
 This project represents my exploration of Java-based web development and my attempt to turn a creative idea into a working application.
 
-\<p align="center">   \<a href="[https://github.com/Ajay14-08](https://github.com/Ajay14-08)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/ajay-sundaram-a-a342a0379/](https://www.linkedin.com/in/ajay-sundaram-a-a342a0379/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/Ajay14-08">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/ajay-sundaram-a-a342a0379/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
 
 ---
 
@@ -503,12 +514,12 @@ This project represents my exploration of Java-based web development and my atte
 
 - Inspired by the communication concept in Christopher Nolan's *Interstellar*.
 - International Morse Code reference conventions.
-- Java, Jakarta Servlet, JSP and Apache Tomcat documentation.
+- Java, Jakarta Servlet, JSP, and Apache Tomcat documentation.
 
 ---
 
-\<p align="center">
-&#x20; \<strong>STAY // ENDURANCE // TESSERACT RELAY\</strong>
-&#x20; \<br/>
-&#x20; \<em>Built to explore communication through dots and dashes.\</em>
-\</p>
+<p align="center">
+  <strong>STAY // ENDURANCE // TESSERACT RELAY</strong>
+  <br/>
+  <em>Built to explore communication through dots and dashes.</em>
+</p>
