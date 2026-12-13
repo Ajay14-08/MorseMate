@@ -430,9 +430,37 @@ button:active {
     color: #38bdf8;
 }
 
+/* Horizontal scrolling container for the reference matrix */
+.morse-grid-scroll {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    touch-action: pan-x pan-y;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(56, 189, 248, 0.75) rgba(8, 13, 28, 0.65);
+}
+
+.morse-grid-scroll::-webkit-scrollbar {
+    height: 8px;
+}
+
+.morse-grid-scroll::-webkit-scrollbar-track {
+    background: rgba(8, 13, 28, 0.65);
+    border-radius: 8px;
+}
+
+.morse-grid-scroll::-webkit-scrollbar-thumb {
+    background: rgba(56, 189, 248, 0.75);
+    border-radius: 8px;
+}
+
 .morse-grid {
     display: grid;
-    grid-template-columns: repeat(9, 1fr);
+    grid-template-columns: repeat(9, minmax(0, 1fr));
+    min-width: 680px;
     gap: 8px;
     padding: 16px 18px 18px;
     border-top: 1px solid rgba(255, 255, 255, 0.2);
@@ -497,10 +525,6 @@ button:active {
 
     .cards-wrapper {
         grid-template-columns: 1fr;
-    }
-
-    .morse-grid {
-        grid-template-columns: repeat(6, 1fr);
     }
 
     .console-footer {

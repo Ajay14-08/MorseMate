@@ -8,7 +8,7 @@
           type="image/svg+xml"
           href="${pageContext.request.contextPath}/morse-code.svg">
     <title>MorseMate | Endurance Quantum Telemetry</title>
-    <link rel="stylesheet" href="${pageContext.request.contextPath}/style.css?v=8">
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/style.css?v=9">
 </head>
 <body>
 
@@ -279,7 +279,8 @@
                 <span class="drawer-hint">[CLICK TO EXPAND]</span>
             </summary>
 
-            <div class="morse-grid">
+            <div class="morse-grid-scroll">
+                <div class="morse-grid">
 
                 <!-- Alphabets A-Z -->
                 <div class="morse-cell" onclick="copyMorse(this)"><b>A</b><span>.-</span></div>
@@ -321,6 +322,7 @@
                 <div class="morse-cell num" onclick="copyMorse(this)"><b>8</b><span>---..</span></div>
                 <div class="morse-cell num" onclick="copyMorse(this)"><b>9</b><span>----.</span></div>
 
+                </div>
             </div>
 
         </details>
@@ -440,7 +442,7 @@
                 </div>
 
                 <div class="mm-social-links">
-                    <a href="[PLACEHOLDER: YOUR_GITHUB_PROFILE_URL]"
+                    <a href="https://github.com/Ajay14-08"
                        target="_blank"
                        rel="noopener noreferrer"
                        class="mm-social-btn mm-social-github">
@@ -452,7 +454,7 @@
                         <span>GitHub</span>
                     </a>
 
-                    <a href="[PLACEHOLDER: YOUR_LINKEDIN_PROFILE_URL]"
+                    <a href="https://www.linkedin.com/in/ajay-sundaram-a-a342a0379/"
                        target="_blank"
                        rel="noopener noreferrer"
                        class="mm-social-btn mm-social-linkedin">
